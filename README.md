@@ -1,4 +1,4 @@
-# CKD-Project
+# SulfR-Project
 
 本项目包含 CKD 队列物种及基因丰度分析、代谢物相关性分析，以及 JGI SulfR-H/T MAG 的地理分布、生态组成和生境富集分析。
 
